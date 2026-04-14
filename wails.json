@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "CodexSwitch",
+  "outputfilename": "CodexSwitch",
+  "frontend:install": "cmd /c npm.cmd install",
+  "frontend:build": "cmd /c npm.cmd run build",
+  "frontend:dev:watcher": "cmd /c npm.cmd run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Skye",
+    "email": "skai-zhang@hotmail.com"
+  }
+}

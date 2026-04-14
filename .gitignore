@@ -1,0 +1,21 @@
+# Wails / Go build artifacts
+/build/bin/
+/frontend/dist/
+/frontend/tsconfig.tsbuildinfo
+/frontend/package.json.md5
+
+# Frontend dependencies
+/frontend/node_modules/
+
+# Local scratch workspace
+/_probe/
+
+# Go test / coverage outputs
+*.out
+coverage.out
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
