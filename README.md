@@ -1,5 +1,7 @@
 # CodexSwitch
 
+[![LDO](https://ldo.betax.dev/badge/community)](https://linux.do/)
+
 CodexSwitch 是一个基于 **Go + Wails + Viper + React + Vite** 的桌面工具，用来编辑：
 
 `C:\Users\<UserName>\.codex\managed_config.toml`
